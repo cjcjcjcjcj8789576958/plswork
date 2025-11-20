@@ -1,0 +1,35 @@
+{
+  "name": "the-powder-toy-wasm",
+  "version": "99.3.384",
+  "description": "The Powder Toy - A free physics sandbox game compiled to WebAssembly",
+  "main": "index.html",
+  "scripts": {
+    "build": "bash build-wasm.sh",
+    "serve": "cd web-dist && python -m http.server 8000",
+    "deploy:netlify": "netlify deploy --prod --dir web-dist",
+    "deploy:vercel": "vercel --prod",
+    "clean": "rm -rf build web-dist"
+  },
+  "keywords": [
+    "physics",
+    "sandbox",
+    "simulation",
+    "webassembly",
+    "wasm",
+    "game"
+  ],
+  "author": "The Powder Toy Contributors",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/The-Powder-Toy/The-Powder-Toy.git"
+  },
+  "homepage": "https://powdertoy.co.uk/",
+  "devDependencies": {
+    "netlify-cli": "^latest",
+    "vercel": "^latest"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
